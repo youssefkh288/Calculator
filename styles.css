@@ -1,0 +1,139 @@
+body {
+
+    background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+
+.calculator {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    margin: 50px;
+    width: 30%;
+    max-width: 1080px;
+    height: 70vh;
+    display: grid;
+    grid-template-rows: 80px repeat(5, 1fr);
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.resultbar {
+    grid-column: 1 / -1;
+    background: rgba(0, 0, 0, 0.2);
+    color: white;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 2rem;
+    text-align: right;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    box-sizing: border-box;
+    min-height: 60px;
+    overflow: hidden;
+
+}
+
+button {
+    font-size: 1.5rem;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.15);
+    transition: background 0.2s;
+    width: 100%;
+    height: 100%;
+}
+
+.key {
+    background: #1e2a33;
+    color: #e0e6ed;
+}
+
+.clear {
+    background: #c03a2b96;
+    color: #fff;
+}
+
+.method {
+    background: #375a7f;
+    color: #fff;
+}
+
+.equal {
+    background: #00b894;
+    color: #fff;
+}
+
+.key:hover,
+.method:hover,
+.equal:hover {
+    background: #4d6d89;
+    color: #fff;
+}
+.clear:hover{
+    background:#e74c3c;
+    color:white;
+}
+
+
+
+@media (max-width: 768px) {
+  .calculator {
+    width: 90vw;
+    height: 85vh;
+    padding: 15px;
+    gap: 8px;
+    grid-template-rows: 60px repeat(5, 1fr);
+  }
+
+  .resultbar {
+    font-size: 1.5rem;
+    padding: 12px;
+    min-height: 50px;
+  }
+}
+
+@media (max-width: 500px) {
+  .calculator {
+    width: 95vw;
+    height: 50vh;
+    padding: 10px;
+    gap: 5px;
+    grid-template-rows: 50px repeat(5, 1fr);
+  }
+
+  .resultbar {
+    font-size: 1.1rem;
+    padding: 8px;
+    min-height: 40px;
+  }
+
+  button {
+    font-size: 1rem;
+    padding: 0.6rem;
+  }
+}
+
+@media (max-width: 375px) {
+  button {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+
+  .resultbar {
+    font-size: 1rem;
+    padding: 6px;
+  }
+}
